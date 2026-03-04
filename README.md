@@ -29,5 +29,7 @@ Meu nome é André Rodrigues Miranda Júnior, tenho 22 anos e sou natural de Bra
   <img alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
 </p>
 </p>
+
+
 <br/>
 <br/>
