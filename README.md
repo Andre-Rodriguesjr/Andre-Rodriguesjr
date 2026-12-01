@@ -1,7 +1,7 @@
 
 <!-- BANNER ROCK -->
 <div align="center">
-  <img src="banner-rock.png" width="100%" />
+  <img src="Mural Bandas.png" width="100%" />
 </div>
 
 <br>
