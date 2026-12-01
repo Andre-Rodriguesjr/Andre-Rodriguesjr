@@ -1,35 +1,118 @@
-# 🤓 André Rodrigues 
 
-**`Desenvolvedor Backend`**
+<!-- BANNER ROCK -->
+<div align="center">
+  <img src="banner-rock.png" width="100%" />
+</div>
 
-Meu nome é André Rodrigues Miranda Júnior, tenho 22 anos e sou natural de Brasília. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas pela Faculdade Projeção.Tenho foco no desenvolvimento Back-End, especialmente com a linguagem Java. Atualmente, estou me aprimorando em Java e iniciando meus estudos em Spring Boot para construção de APIs e microsserviços.
+<br>
 
-<p align="left">
-    <a href="https://www.linkedin.com/in/andr%C3%A9-rodrigues-884689240/">
-        <img 
-            alt="Me siga no LinkedIn" 
-            title="Me siga no LinkedIn" 
-            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-236ad3?logo=linkedin&labelColor=1155ba&style=for-the-badge&logoColor=white" 
-        />
-    </a>
+<h1 align="center">André Rodrigues</h1>
+
+<h3 align="center">
+  Desenvolvedor Java | Back-end
+</h3>
+
+<p align="center">
+  Desenvolvedor formado em Análise e Desenvolvimento de Sistemas,
+  com foco em Java, Spring Boot e desenvolvimento back-end.
 </p>
 
+<p align="center">
+  Buscando minha primeira oportunidade como Desenvolvedor Java Júnior.
+</p>
 
 ---
 
-###  Linguagens e Tecnologias
+## 👨‍💻 Sobre mim
 
+Olá! Sou André Rodrigues, formado em Análise e Desenvolvimento de Sistemas pela UniProjeção.
 
+Tenho experiência com Java e Spring Boot adquirida durante minha experiência na Fábrica de Software da faculdade.
 
-<p align="left">
-  <img alt="Java" title="Java" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img alt="Spring Boot" title="Spring Boot" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-  <img alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-  <img alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+Atualmente, estou aprimorando meus conhecimentos em desenvolvimento back-end, construindo projetos práticos e estudando novas tecnologias.
+
+- 🎓 Análise e Desenvolvimento de Sistemas.
+- ☕ Foco em Java e Spring Boot.
+- 🗄️ Experiência com MySQL e bancos de dados relacionais.
+- 🚀 Desenvolvendo projetos para meu portfólio.
+- 🎯 Em busca de uma oportunidade como Desenvolvedor Java Júnior.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Back-end
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql" />
 </p>
+
+### Front-end
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
 </p>
 
+### Ferramentas
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode" />
+</p>
 
-<br/>
-<br/>
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Andre-Rodriguesjr&show_icons=true&theme=transparent&hide_border=true&title_color=ff1e1e&icon_color=ff1e1e&text_color=c9d1d9&locale=pt-br"
+  />
+
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre-Rodriguesjr&layout=compact&theme=transparent&hide_border=true&title_color=ff1e1e&text_color=c9d1d9&langs_count=8"
+  />
+
+</div>
+
+---
+
+## 🔥 Atividade no GitHub
+
+<div align="center">
+
+  <img width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Andre-Rodriguesjr&bg_color=00000000&color=ff1e1e&line=ff1e1e&point=ffffff&area=true&hide_border=true"
+  />
+
+</div>
+
+---
+
+## 🚀 Projetos
+
+Tenho desenvolvido projetos práticos para aprimorar meus conhecimentos em programação, principalmente utilizando Java, Spring Boot e MySQL.
+
+Confira meus repositórios para conhecer um pouco mais do meu trabalho:
+
+<p align="center">
+  <a href="https://github.com/Andre-Rodriguesjr?tab=repositories">
+    <img src="https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🎯 Objetivo profissional
+
+Busco minha primeira oportunidade como Desenvolvedor Java Júnior, onde possa aplicar meus conhecimentos, contribuir com projetos reais e continuar evoluindo profissionalmente.
+
+Acredito no aprendizado contínuo, na colaboração e na construção de soluções bem estruturadas.
+
+---
+
+<div align="center">
+
+### "Keep learning. Keep building."
+
+<img src="https://img.shields.io/badge/Java-Back--End-ff1e1e?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-Development-ff1e1e?style=flat-square&logo=springboot&logoColor=white" />
+
+</div>
