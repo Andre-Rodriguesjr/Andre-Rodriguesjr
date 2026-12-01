@@ -1,106 +1,79 @@
+\<!-- BANNER ROCK -->
 
-<!-- BANNER ROCK -->
-<div align="center">
-  <img src="Mural Bandas.png" width="100%" />
-</div>
+\<div align="center">
+&#x20; \<img src="Mural Bandas.png" width="100%" alt="Rock and Metal Banner" />
+\</div>
 
-<br>
+\<br>
 
-<h1 align="center">André Rodrigues</h1>
+\<h1 align="left">André Rodrigues\</h1>
 
-<h3 align="center">
-  Desenvolvedor Java | Back-end
-</h3>
+**`Desenvolvedor Java | Back-end`**
 
-<p align="center">
-  Desenvolvedor formado em Análise e Desenvolvimento de Sistemas,
-  com foco em Java, Spring Boot e desenvolvimento back-end.
-</p>
+Olá! Me chamo André Rodrigues, sou formado em Análise e Desenvolvimento de Sistemas pela UniProjeção. Tenho experiência com Java e Spring Boot adquirida durante minha atuação na Fábrica de Software da faculdade.
 
-<p align="center">
-  Buscando minha primeira oportunidade como Desenvolvedor Java Júnior.
-</p>
+Atualmente, estou aprimorando meus conhecimentos em desenvolvimento back-end, com foco na construção de APIs REST, programação orientada a objetos e bancos de dados relacionais.
+
+Gosto de desenvolver projetos práticos, explorar novas tecnologias e transformar ideias em soluções através da programação.
+
+\<p align="left">     \<a href="[https://github.com/Andre-Rodriguesjr?tab=repositories](https://github.com/Andre-Rodriguesjr?tab=repositories)">         \<img alt="Repositórios" title="Meus repositórios" src="[https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-181717?style=for-the-badge\&logo=github\&logoColor=white)" />     \</a>     \<a href="[https://github.com/Andre-Rodriguesjr?tab=followers](https://github.com/Andre-Rodriguesjr?tab=followers)">         \<img alt="Seguidores" title="Seguidores no GitHub" src="[https://img.shields.io/github/followers/Andre-Rodriguesjr?style=for-the-badge&color=8B0000&labelColor=181717&logo=github&logoColor=white&label=Seguidores](https://img.shields.io/github/followers/Andre-Rodriguesjr?style=for-the-badge\&color=8B0000\&labelColor=181717\&logo=github\&logoColor=white\&label=Seguidores)" />     \</a>     \<a href="[https://github.com/Andre-Rodriguesjr?tab=stars](https://github.com/Andre-Rodriguesjr?tab=stars)">         \<img alt="Estrelas" title="Estrelas recebidas" src="[https://img.shields.io/github/stars/Andre-Rodriguesjr?style=for-the-badge&color=8B0000&labelColor=181717&logo=github&logoColor=white&label=Estrelas](https://img.shields.io/github/stars/Andre-Rodriguesjr?style=for-the-badge\&color=8B0000\&labelColor=181717\&logo=github\&logoColor=white\&label=Estrelas)" />     \</a> \</p>
 
 ---
 
-## 👨‍💻 Sobre mim
+### 👨🏻‍💻 Sobre mim
 
-Olá! Sou André Rodrigues, formado em Análise e Desenvolvimento de Sistemas pela UniProjeção.
-
-Tenho experiência com Java e Spring Boot adquirida durante minha experiência na Fábrica de Software da faculdade.
-
-Atualmente, estou aprimorando meus conhecimentos em desenvolvimento back-end, construindo projetos práticos e estudando novas tecnologias.
-
-- 🎓 Análise e Desenvolvimento de Sistemas.
-- ☕ Foco em Java e Spring Boot.
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas pela UniProjeção.
+- ☕ Foco em desenvolvimento Back-end com Java.
+- 🌱 Aprimorando conhecimentos em Spring Boot.
+- 🔗 Conhecimentos em desenvolvimento de APIs REST.
 - 🗄️ Experiência com MySQL e bancos de dados relacionais.
-- 🚀 Desenvolvendo projetos para meu portfólio.
-- 🎯 Em busca de uma oportunidade como Desenvolvedor Java Júnior.
+- 💻 Desenvolvendo projetos práticos para meu portfólio.
+- 🎯 Em busca da primeira oportunidade como Desenvolvedor Java Júnior.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+### ⚙️ Linguagens e Tecnologias
 
-### Back-end
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql" />
-</p>
+**Back-end**
 
-### Front-end
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
-</p>
+\<img align="left" alt="Java" title="Java" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg)" />
+\<img align="left" alt="Spring Boot" title="Spring Boot" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg)" />
+\<img align="left" alt="MySQL" title="MySQL" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg)" />
 
-### Ferramentas
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode" />
-</p>
+\<br clear="left"/>
 
----
+**Front-end**
 
-## 📊 GitHub Statistics
+\<img align="left" alt="HTML5" title="HTML5" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)" />
+\<img align="left" alt="CSS3" title="CSS3" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)" />
+\<img align="left" alt="JavaScript" title="JavaScript" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg)" />
 
-<div align="center">
+\<br clear="left"/>
 
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Andre-Rodriguesjr&show_icons=true&theme=transparent&hide_border=true&title_color=ff1e1e&icon_color=ff1e1e&text_color=c9d1d9&locale=pt-br"
-  />
+**Ferramentas**
 
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre-Rodriguesjr&layout=compact&theme=transparent&hide_border=true&title_color=ff1e1e&text_color=c9d1d9&langs_count=8"
-  />
+\<img align="left" alt="Git" title="Git" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg)" /> \<img align="left" alt="GitHub" title="GitHub" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg)" /> \<img align="left" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg)" /> \<img align="left" alt="VS Code" title="VS Code" width="40px" style="padding-right: 10px;" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg)" />
 
-</div>
+\<br clear="left"/> \<br/>
 
 ---
 
-## 🔥 Atividade no GitHub
+### 🚀 Projetos
 
-<div align="center">
+Alguns dos projetos que venho desenvolvendo para colocar meus conhecimentos em prática:
 
-  <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Andre-Rodriguesjr&bg_color=00000000&color=ff1e1e&line=ff1e1e&point=ffffff&area=true&hide_border=true"
-  />
+- **Loja do Mestre André:** projeto de e-commerce com Java, Spring Boot, MySQL, HTML, CSS e JavaScript.
+- **APIs REST:** projetos desenvolvidos utilizando Spring Boot, operações CRUD, DTOs e integração com bancos de dados.
 
-</div>
-
----
-
-## 🚀 Projetos
-
-Tenho desenvolvido projetos práticos para aprimorar meus conhecimentos em programação, principalmente utilizando Java, Spring Boot e MySQL.
-
-Confira meus repositórios para conhecer um pouco mais do meu trabalho:
-
-<p align="center">
-  <a href="https://github.com/Andre-Rodriguesjr?tab=repositories">
-    <img src="https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/Andre-Rodriguesjr?tab=repositories](https://github.com/Andre-Rodriguesjr?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/VER%20PROJETOS-8B0000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VER%20PROJETOS-8B0000?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🎯 Objetivo profissional
+### 🎯 Objetivo profissional
 
 Busco minha primeira oportunidade como Desenvolvedor Java Júnior, onde possa aplicar meus conhecimentos, contribuir com projetos reais e continuar evoluindo profissionalmente.
 
@@ -108,11 +81,10 @@ Acredito no aprendizado contínuo, na colaboração e na construção de soluç�
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### "Keep learning. Keep building."
+**"Keep learning. Keep building."**
 
-<img src="https://img.shields.io/badge/Java-Back--End-ff1e1e?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Boot-Development-ff1e1e?style=flat-square&logo=springboot&logoColor=white" />
+\<sub>Java • Spring Boot • MySQL • Back-end Development\</sub>
 
-</div>
+\</div>
